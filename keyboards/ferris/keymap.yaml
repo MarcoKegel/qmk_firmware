@@ -1,0 +1,48 @@
+# config for https://keymap-drawer.streamlit.app
+layout:
+  qmk_keyboard: ferris_rotated
+  layout_name: LAYOUT_split_3x5_2
+layers:
+  ALPHA:
+    - [Q, W, F, P, B, J, L, U, Y, "'"]
+    - [{h: Gui, t: A}, {h: Alt, t: R}, {h: Ctrl, t: S}, {h: Shift, t: T}, G, M, {h: Shift, t: N}, {h: Ctrl, t: E}, {h: Alt, t: L}, {h: Gui, t: O}]
+    - [Z, X, C, D, V, K, H, ",", ., /]
+    - {h: NAV, t: Space, type: ghost}
+    - {h: NUM, t: Tab}
+    - {h: NUM, t: Enter}
+    - {h: NAM, t: bc, type: ghost}
+  NUM:
+    - [ {t: 1, s: "!"}, {t: 2, s: "@"}, {t: 3, s: "#"}, {t: 4, s: "$"}, {t: 5, s: "%"}, {t: 6, s: "^"},{t: 7, s: "&"}, {t: 8, s: "*"}, {t: 9, s: "("}, {t: 0, s: ")"}]
+    - [{h: Gui, t: ""}, {h: Alt, t: ""}, {h: Ctrl, t: ""}, {h: Shift, t: ""}, "(", ")", {h: Shift, t: ""}, {h: Ctrl, t: ""}, {h: Alt, t: ""}, {h: Gui, t: ""}]
+    - [null, null, "{", "}", "~", {t: "`", s: "~"},{t: "[", s: ""}, {t: "]", s: "^"}, {t: ",", s: "<"}, {t: '.', s: ">"}]
+    - {type: held}
+    -
+    -
+    - {type: held}
+  NAV:
+    - ["Win Close", "Tab Prev", "Tab Next", "Tab Close", "Vol Up", Home, "Page Down", "Page Up", End, null]
+    - [{h: Gui, t: ""}, {h: Alt, t: ""}, {h: Ctrl, t: ""}, {h: Shift, t: ""}, "", "", {h: Shift, t: ""}, {h: Ctrl, t: ""}, {h: Alt, t: ""}, {h: Gui, t: ""}]
+    - [null, "Win Prev", "Win Next", "Paste", "Play Pause", Insert, Delete, Prev, Next, null]
+    -
+    - {type: held}
+    - {type: held}
+    -
+  FUN:
+    - [F1, F2, F3, F4, F5, F6, F7, F8, F9, F10]
+    - [{h: Gui, t: ""}, {h: Alt, t: ""}, {h: Ctrl, t: ""}, {h: Shift, t: ""}, "", "", {h: Shift, t: ""}, {h: Ctrl, t: ""}, {h: Alt, t: ""}, {h: Gui, t: ""}]
+    - [null, "Desk Prev", "Desk Next", F11, F12, "Out USB", "Out BLE", "Print Scrn", "Pause Break", "BT CLR"]
+    - {type: held}
+    - {type: held}
+    - {type: held}
+    - {type: held}
+combos:
+  - {p: [1, 2], k: "{", l: ["ALPHA"]}
+  - {p: [2, 3], k: "}", l: ["ALPHA"]}
+  - {p: [8, 9], k: "\\", l: ["ALPHA"]}
+  - {p: [11, 12], k: "(", l: ["ALPHA"]}
+  - {p: [12, 13], k: ")", l: ["ALPHA"]}
+  - {p: [18, 19], k: ";", l: ["ALPHA"]}
+  - {p: [21, 22], k: "[", l: ["ALPHA"]}
+  - {p: [22, 23], k: "]", l: ["ALPHA"]}
+
+
