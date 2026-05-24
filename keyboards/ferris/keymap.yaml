@@ -13,16 +13,16 @@ layers:
     - {h: NAM, t: bc, type: ghost}
   NUM:
     - [ {t: 1, s: "!"}, {t: 2, s: "@"}, {t: 3, s: "#"}, {t: 4, s: "$"}, {t: 5, s: "%"}, {t: 6, s: "^"},{t: 7, s: "&"}, {t: 8, s: "*"}, {t: 9, s: "("}, {t: 0, s: ")"}]
-    - [{h: Gui, t: ""}, {h: Alt, t: ""}, {h: Ctrl, t: ""}, {h: Shift, t: ""}, "(", ")", {h: Shift, t: ""}, {h: Ctrl, t: ""}, {h: Alt, t: ""}, {h: Gui, t: ""}]
+    - [{h: Gui, t: ""}, {h: Alt, t: ""}, {h: Ctrl, t: ""}, {h: Shift, t: ""}, "(", ")", {h: Shift, t: "-", s: "_"}, {h: Ctrl, t: "=", s: "+"}, {h: Alt, t: "\\", s: "|"}, {h: Gui, t: ";", s: ":"}]
     - [null, null, "{", "}", "~", {t: "`", s: "~"},{t: "[", s: ""}, {t: "]", s: "^"}, {t: ",", s: "<"}, {t: '.', s: ">"}]
     - {type: held}
     -
     -
     - {type: held}
   NAV:
-    - ["Win Close", "Tab Prev", "Tab Next", "Tab Close", "Vol Up", Home, "Page Down", "Page Up", End, null]
-    - [{h: Gui, t: ""}, {h: Alt, t: ""}, {h: Ctrl, t: ""}, {h: Shift, t: ""}, "", "", {h: Shift, t: ""}, {h: Ctrl, t: ""}, {h: Alt, t: ""}, {h: Gui, t: ""}]
-    - [null, "Win Prev", "Win Next", "Paste", "Play Pause", Insert, Delete, Prev, Next, null]
+    - [ESC, "CUT", "COPY", "PASTE", null, Insert, Home, Up, End, PG_UP]
+    - [{h: Gui, t: ""}, {h: Alt, t: ""}, {h: Ctrl, t: ""}, {h: Shift, t: ""}, "", "Delete", {h: Shift, t: "Left"}, {h: Ctrl, t: "Down"}, {h: Alt, t: "Right"}, {h: Gui, t: "PG_DWN"}]
+    - [null, null,null, null, null, Menu, VD_LEFT, null, VD_RIGHT, Print]
     -
     - {type: held}
     - {type: held}
@@ -44,5 +44,6 @@ combos:
   - {p: [18, 19], k: ";", l: ["ALPHA"]}
   - {p: [21, 22], k: "[", l: ["ALPHA"]}
   - {p: [22, 23], k: "]", l: ["ALPHA"]}
+
 
 
