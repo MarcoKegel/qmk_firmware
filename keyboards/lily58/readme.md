@@ -1,5 +1,44 @@
 # Lily58
 
+## TL;DR
+
+```shell
+sudo dnf install qmk
+
+qmk setup
+qmk compile -kb lily58/rev1 -km meixner
+qmk flash lily58_rev1_meixner.hex
+
+```
+
+## Keymap
+
+- Use [keymap drawer](https://keymap-drawer.streamlit.app/) to create and document the layout
+
+
+### actual layout
+
+![](./keymaps/meixner/my_keymap%20_colemak-dh.svg)
+
+[json configuration](./keymaps/meixner/my_keymap%20_colemak-dh.yaml)
+
+### colemak-dh
+
+- the keymap base on the [colemak-dh](https://colemakmods.github.io/mod-dh/) layout on the alpha layer
+- the other layers are work in progress.
+
+## Troubleshooting
+
+### Flashing 
+
+=> Flash both parts of the keyboard with the same firmware. CAUTION: the two parts should be not connected via trrs cable
+
+### When the right hand side is not detected
+=> `#define SPLIT_USB_DETECT` did the trick for the pro micros
+
+
+## Original documentation
+
 Lily58 is 6×4+5keys column-staggered split keyboard.
 
 ![Lily58_01](https://user-images.githubusercontent.com/6285554/50394214-72479880-079f-11e9-9d91-33fdbf1d7715.jpg)
