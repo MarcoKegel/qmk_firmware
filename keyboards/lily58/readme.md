@@ -22,6 +22,8 @@ qmk flash lily58_rev1_meixner.hex
 
 [json configuration](./keymaps/meixner/my_keymap%20_colemak-dh.yaml)
 
+On the alpha layer, press `7` and `8` together to send `KC_EQL` (`=` with a US keyboard layout). QMK uses a 50 ms combo window by default.
+
 ### colemak-dh
 
 - the keymap base on the [colemak-dh](https://colemakmods.github.io/mod-dh/) layout on the alpha layer

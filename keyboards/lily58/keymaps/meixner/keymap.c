@@ -108,6 +108,30 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
 };
 
+#ifdef COMBO_ENABLE
+
+const uint16_t PROGMEM combo_7_8[] = {KC_7, KC_8, COMBO_END};
+const uint16_t PROGMEM combo_8_9[] = {KC_8, KC_9, COMBO_END};
+const uint16_t PROGMEM combo_L_U[] = {KC_L, KC_U, COMBO_END};
+const uint16_t PROGMEM combo_U_Y[] = {KC_U, KC_Y, COMBO_END};
+const uint16_t PROGMEM combo_N_E[] = {KC_N, KC_E, COMBO_END};
+const uint16_t PROGMEM combo_E_I[] = {KC_E, KC_I, COMBO_END};
+const uint16_t PROGMEM combo_H_COMM[] = {KC_H, KC_COMM, COMBO_END};
+const uint16_t PROGMEM combo_COMM_DOT[] = {KC_COMM, KC_DOT, COMBO_END};
+combo_t key_combos[] = {
+  COMBO(combo_7_8, KC_EQL),
+  COMBO(combo_8_9, KC_PLUS),
+  COMBO(combo_L_U, KC_LEFT_BRACKET),
+  COMBO(combo_U_Y, KC_RIGHT_BRACKET),
+  COMBO(combo_N_E, KC_LCBR),
+  COMBO(combo_E_I, KC_RCBR),
+  COMBO(combo_H_COMM, KC_LPRN),
+  COMBO(combo_COMM_DOT, KC_RPRN),
+
+};
+
+#endif // COMBO_ENABLE
+
 #ifdef OLED_ENABLE
 
 oled_rotation_t oled_init_user(oled_rotation_t rotation) {
