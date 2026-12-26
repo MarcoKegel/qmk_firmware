@@ -50,8 +50,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
   [_LAYOUT_R1] = LAYOUT(
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
-  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
-  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_HOME,       KC_PAGE_DOWN,  KC_PAGE_UP,    KC_END,          KC_NO,
+  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_LEFT), LCTL_T(KC_DOWN), LALT_T(KC_UP), LGUI_T(KC_RIGHT),  KC_NO,
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_NO,         KC_NO,         KC_DOT,        KC_NO,          KC_NO ,
                                                   KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
   ),
