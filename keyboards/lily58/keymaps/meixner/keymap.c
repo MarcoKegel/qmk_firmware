@@ -42,9 +42,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   ),
 [_LAYOUT_L1] = LAYOUT(
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
-  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
-  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
-  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_NO,         KC_NO,         KC_DOT,        KC_NO,          KC_NO ,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_F9,         KC_F10,        KC_F11,        KC_F12,         KC_NO,
+  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_F5), LCTL_T(KC_F6), LALT_T(KC_F7), LGUI_T(KC_F8),  KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_F1,         KC_F2,         KC_F3,         KC_F4,          KC_NO ,
                                                   KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
   ),
 
