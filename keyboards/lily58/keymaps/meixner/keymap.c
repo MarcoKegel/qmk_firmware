@@ -18,24 +18,29 @@
 #include <stdio.h>
 
 enum layer_number {
-  _QWERTY = 0,
-  _LOWER,
-  _RAISE,
-  _ADJUST,
+  _LAYOUT_ALPHA = 0,
+    _LAYOUT_L1, // 1
+    _LAYOUT_R1, // 2
+    _LAYOUT_L2, // 3
+    _LAYOUT_R2, // 4
+    _LAYOUT_L3, // 5
+    _LAYOUT_R3, // 6
+    _LAYOUT_L4, // 7
+    _LAYOUT_R4, // 8
+  
 };
 
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
- [_QWERTY] = LAYOUT(
+ [_LAYOUT_ALPHA] = LAYOUT(
   KC_ESC,   KC_1,         KC_2,        KC_3,         KC_4,             KC_5,                          KC_6,     KC_7,         KC_8,         KC_9,         KC_0,         KC_GRV,
   KC_TAB,   KC_Q,         KC_W,        KC_F,         KC_P,             KC_B,                          KC_J,     KC_L,         KC_U,         KC_Y,         KC_SCLN,      KC_BSLS,
   KC_NO,    LGUI_T(KC_A), LALT_T(KC_R), LCTL_T(KC_S), LSFT_T(KC_T),     KC_G,                         KC_M,     LSFT_T(KC_N), LCTL_T(KC_E), LALT_T(KC_I), LGUI_T(KC_O), KC_QUOT,
   KC_NO,    KC_Z,         KC_X,         KC_C,         KC_D,             KC_V,   KC_NO,        KC_NO,  KC_K,     KC_H,         KC_COMM,      KC_DOT,       KC_SLSH,      KC_NO ,
-                                  LT(1,KC_NO), LT(2,KC_NO),  LT(3,KC_SPC), LT(4,KC_NO),           LT(4,KC_ENT),    LT(3,KC_BSPC),  LT(2,KC_NO), LT(1,KC_NO)
+                                  LT(7,KC_NO), LT(5,KC_NO),  LT(3,KC_SPC), LT(1,KC_NO),           LT(2,KC_ENT),    LT(4,KC_BSPC),  LT(6,KC_NO), LT(8,KC_NO)
   ),
-
- [_LOWER] = LAYOUT(
+[_LAYOUT_L1] = LAYOUT(
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
   KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
@@ -43,7 +48,23 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                                   KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
   ),
 
-[_RAISE] = LAYOUT(
+  [_LAYOUT_R1] = LAYOUT(
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_NO,         KC_NO,         KC_DOT,        KC_NO,          KC_NO ,
+                                                  KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
+  ),
+
+[_LAYOUT_L2] = LAYOUT(
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_NO,         KC_NO,         KC_DOT,        KC_NO,          KC_NO ,
+                                                  KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
+  ),
+
+[_LAYOUT_R2] = LAYOUT(
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
   KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
@@ -52,7 +73,32 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   ),
 
 
-  [_ADJUST] = LAYOUT(
+  [_LAYOUT_L3] = LAYOUT(
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_NO,         KC_NO,         KC_DOT,        KC_NO,          KC_NO ,
+                                                  KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
+  ),
+
+
+  [_LAYOUT_R3] = LAYOUT(
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_NO,         KC_NO,         KC_DOT,        KC_NO,          KC_NO ,
+                                                  KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
+  ),
+
+  [_LAYOUT_L4] = LAYOUT(
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
+  KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
+  KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_V,   KC_NO,    KC_NO,    KC_NO,     KC_NO,         KC_NO,         KC_DOT,        KC_NO,          KC_NO ,
+                                                  KC_NO,   KC_NO,    KC_NO,    KC_NO,               KC_NO,    KC_NO,  KC_NO, KC_NO
+  ),
+
+  [_LAYOUT_R4] = LAYOUT(
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
   KC_NO,  KC_NO,         KC_NO,         KC_NO,         KC_NO,             KC_NO,                      KC_NO,     KC_NO,         KC_NO,         KC_NO,         KC_NO,          KC_NO,
   KC_NO,  LGUI_T(KC_NO), LALT_T(KC_NO), LCTL_T(KC_NO), LSFT_T(KC_NO),     KC_G,                       KC_NO,     LSFT_T(KC_NO), LCTL_T(KC_NO), LALT_T(KC_NO), LGUI_T(KC_NO),  KC_NO,
@@ -136,7 +182,7 @@ static void render_status(void) {
     oled_write_P(PSTR("layer "), false);
 
     switch (get_highest_layer(layer_state)) {
-        case _QWERTY:
+        case _LAYOUT_ALPHA:
             oled_write_P(PSTR("QWERTY"), false);
             break;
         case _LOWER:
